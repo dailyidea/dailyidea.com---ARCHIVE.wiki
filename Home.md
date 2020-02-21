@@ -2,8 +2,9 @@
 
 ``` bash
 
+# copy .env.example and insert correct config values into it
 cp .env.example .env
-# insert correct config values into '.env'
+
 
 # install dependencies
 $ yarn install
