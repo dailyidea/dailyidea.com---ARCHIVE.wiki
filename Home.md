@@ -1,3 +1,5 @@
+## Launch
+
 To run the project locally, go to 'front' directory and run it from there.
 
 ``` bash
@@ -12,3 +14,9 @@ $ yarn install
 # serve with hot reload at localhost:3000
 $ yarn run dev
 ```
+
+## Config
+
+Configuration data is stored in `.env` file in each project 
+
+/// (or in `conf/{env}.env?` - not clear)
