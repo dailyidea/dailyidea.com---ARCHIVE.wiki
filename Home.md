@@ -1,4 +1,4 @@
-* To run the project locally, go to 'front' directory and run it from there.
+To run the project locally, go to 'front' directory and run it from there.
 
 ``` bash
 
